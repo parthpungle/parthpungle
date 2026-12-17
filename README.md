@@ -43,7 +43,7 @@
 </td>
 <td width="50%" valign="top">
 
-### ☁️ [CloudSnip](https://github.com/parthpungle/CloudSnip)
+### ☁️ [Tesseract](https://github.com/parthpungle/Tesseract)
 **Cloud cost intelligence** · *Team project, Hackathon 2026* — watches a live Google Cloud project, spots cost anomalies with ML and **fixes them automatically**.
 
 - Telemetry pipeline (monitoring, billing, inventory) every 5 min into MongoDB Atlas
