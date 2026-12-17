@@ -1,8 +1,8 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Parth Pungle</h1>
 
 <p align="center">
-  <b>Full-Stack & AI Developer</b> — I build LLM-powered apps, ML services and cloud tooling, end to end.<br/>
-  📍 Bengaluru, India
+  <b>Full-Stack & AI Developer</b> — I build LLM-powered apps, ML services and cloud tooling, end to end. Seeking Internships for Summer 2027<br/>
+  📍 Bengaluru, India & Pune, India
 </p>
 
 <p align="center">
